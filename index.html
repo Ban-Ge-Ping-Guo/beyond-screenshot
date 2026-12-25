@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyond Screenshot · 图外两格</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body><header><i>∿</i><strong>Beyond Screenshot</strong><span>图外两格</span><div class="spacer"></div><button id="example">载入样例</button><label class="button primary">打开 CSV / PNG<input hidden type="file" id="file" accept=".png,.csv,.tsv,.txt"></label></header>
+<main><div class="row"><div><div class="kicker">SCOPE / OFFLINE</div><h1>把可以复查的曲线发出去</h1></div><div class="spacer"></div><span id="source"></span></div>
+<div id="error" role="alert"></div>
+<div class="grid"><div class="stack"><section class="box stack"><div class="row"><h2 id="domain">读数</h2><span class="spacer"></span><button id="home">原窗口</button><button id="all">展开全部数据</button></div>
+<canvas id="plot" width="1440" height="722" aria-label="按住拖动查看实际采样点"></canvas>
+<div id="channels" class="row"></div><div class="row"><label for="cursor">游标</label><input type="range" id="cursor"><output id="readout"></output></div>
+</section><div class="box stack"><div class="row"><h2>显示窗口</h2><span class="spacer"></span><small>采样序号从 0 开始</small></div><div class="row"><label>起点 <input type="number" id="lo"></label><label>终点 <input type="number" id="hi"></label><button id="apply">应用</button><span id="window"></span></div>
+<div class="row"><input type="range" id="low" aria-label="显示起点"><input type="range" id="high" aria-label="显示终点"></div></div></div>
+<aside class="box stack"><div class="kicker">Share / 01</div><h2>允许带走多少数据？</h2><p class="muted">默认只保存可见范围。接收者可以读出所有附带的数据，包括你在这里增加的余量。</p>
+<label>向左多带 <input type="number" min="0" id="left" value="0"> 点</label><label>向右多带 <input type="number" min="0" id="right" value="0"> 点</label><div id="summary"></div>
+<button id="png" class="primary">导出带数据的 PNG ↓</button><button id="plain">仅导出静态图</button><button id="csv">导出上述范围 CSV</button>
+<hr><h3>收到图片？</h3><p class="muted">把原始 PNG 拖到此页，展开附带范围，移动游标。聊天软件重编码可能删除数据，建议按原文件发送。</p>
+<small>CSV 首列为单调递增的时间或频率，其余各列共用一根纵轴。请把单位写进列名。</small></aside></div></main><footer>本机处理 · 新图不携带原文件名。图例和所有通道都会写入，请先检查列名及数据。</footer>
+<script src="src/png.js"></script>
+<script src="src/wave.js"></script>
+<script src="src/plot.js"></script>
+<script src="src/app.js"></script>
+</body></html>
