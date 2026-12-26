@@ -1,5 +1,7 @@
 # Beyond Screenshot
 
+After downloading and extracting the repository, open the [new workspace](studio/index.html) in your browser. Extend the left edge by 300 samples and check how much data the PNG will carry. The [original interface](index.html) and [architecture diagram](studio/architecture.html) also open locally.
+
 [中文说明](README.zh-CN.md) · Send a PNG to a colleague who just wants to see the curve. Give the same file to a colleague who wants to move the cursor, expand the view or export the samples. Everything runs in a local browser.
 
 ![beyond-screenshot in the browser](docs/preview.jpg)

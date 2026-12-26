@@ -1,5 +1,7 @@
 # 图外两格 · Beyond Screenshot
 
+下载并解压完整仓库后，用浏览器在本地打开[新版工作区](studio/index.html)。向左多带 300 个点，查看 PNG 会保留哪些数据。也可打开[原版界面](index.html)或在本地查看[架构图](studio/architecture.html)。
+
 [English](README.md)　将一组数值曲线连同允许分享的数据范围装进 PNG。正常看图可以直接读趋势，接收方用本页打开原文件后，还能移动游标、展开范围或恢复 CSV。适合实验报告、代码评审附件和复核扫频数据。
 
 ![beyond-screenshot in the browser](docs/preview.jpg)
